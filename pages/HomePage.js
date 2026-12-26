@@ -3,7 +3,7 @@ export class HomePage {
     this.page = page;
     this.titulo = page.getByRole('heading', { name: 'Bem-vindo ao Testa aí QA' });
     this.saudacao = page.getByTestId('header-user-name');
-    this.bancoqa = page.getByRole('heading', {name: 'Banco QA'}).locator('..').getByRole('button', {name: 'Acessar'});
+    this.bancoqa = page.locator('.module-card', {hasText: 'Banco QA'}).getByRole('button', {name: 'Acessar'});
   }
 
   async acessarBancoQa() {
